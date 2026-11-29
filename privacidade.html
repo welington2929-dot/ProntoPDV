@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade — ProntoPDV</title>
+<link rel="icon" href="icone.webp">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header><div class="cx topo"><a href="./"><img src="logo.webp" alt="ProntoPDV"></a>
+  <nav><a href="./">Início</a><a href="privacidade.html">Privacidade</a></nav></div></header>
+<main class="cx">
+  <h1>Política de Privacidade</h1>
+  <p class="sub">ProntoPDV — versão 1.0, de 29/11/2026. Segue a Lei Geral de Proteção de Dados (LGPD — Lei 13.709/2018).</p>
+
+  <h2>1. O que é o ProntoPDV</h2>
+  <p>O ProntoPDV é um sistema de caixa (PDV) com emissão de notas fiscais, formado pelo aplicativo ProntoPDV (caixa e cadastro
+  de produtos) e pelo <b>ProntoPDV Sincronizador</b>, programa instalado nos computadores da loja que liga os caixas entre si.
+  Nesta política, "loja" é a pessoa ou empresa que usa o ProntoPDV no seu estabelecimento.</p>
+
+  <h2>2. Onde ficam os dados da loja</h2>
+  <p>Produtos, preços, estoque, vendas, notas fiscais, promoções, fiado e cadastros de clientes da loja ficam <b>nos
+  computadores da própria loja</b>. O desenvolvedor do ProntoPDV não tem acesso a esses dados, a não ser quando a loja pedir
+  ajuda (suporte ou acesso remoto) e autorizar.</p>
+
+  <h2>3. Backup no Google Drive (dados de usuário do Google)</h2>
+  <div class="card">
+    <p style="margin-top:0">O backup na nuvem é <b>opcional</b>. Só funciona se a loja clicar em "Conectar ao Google Drive" no ProntoPDV
+    Sincronizador e autorizar com a conta Google dela.</p>
+    <p><b>O que o ProntoPDV pede ao Google:</b></p>
+    <ul>
+      <li><b>Endereço de e-mail da conta</b> (<code>userinfo.email</code> e <code>openid</code>): só para mostrar na tela do
+      Sincronizador qual conta está conectada;</li>
+      <li><b>Acesso aos arquivos criados pelo próprio ProntoPDV</b> (<code>drive.file</code>): para criar a pasta
+      "ProntoPDV Backups", enviar as cópias de segurança da loja, atualizar essas cópias e apagar as antigas (mesma regra dos
+      backups do computador: 30 dias + o último de cada mês por 12 meses). O ProntoPDV <b>não lê, não vê e não altera nenhum
+      outro arquivo</b> do Google Drive da conta.</li>
+    </ul>
+    <p><b>Para onde vão os dados:</b> as cópias ficam <b>no Google Drive da própria loja</b>, no espaço da conta dela. Elas saem
+    direto do computador da loja para o Google, sem passar por nenhum servidor do ProntoPDV. O desenvolvedor do ProntoPDV não
+    recebe, não guarda e não tem acesso a esses arquivos nem ao e-mail da conta.</p>
+    <p><b>Senha opcional:</b> a loja pode escolher uma senha; aí cada arquivo é trancado (AES-256) no computador da loja antes de
+    ir para o Drive e só abre pelo ProntoPDV com essa senha.</p>
+    <p><b>Autorização guardada:</b> a autorização dada pelo Google fica só no computador da loja que envia os backups, e nunca é
+    enviada a terceiros.</p>
+    <p><b>Como desligar:</b> no Sincronizador, aba Backups → "Desconectar" (a autorização é cancelada no Google), ou na conta
+    Google em myaccount.google.com → Segurança → Apps de terceiros → ProntoPDV → Remover acesso. Os arquivos que já estão no
+    Drive continuam lá até a própria loja apagá-los.</p>
+    <p style="margin-bottom:0">O uso e a transferência, para qualquer outro app, de informações recebidas das APIs do Google seguem a
+    <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>,
+    incluindo os requisitos de Uso Limitado. Os dados do Google <b>não são vendidos, não são usados para publicidade, não são
+    usados para treinar modelos de inteligência artificial</b> e não são transferidos a ninguém.</p>
+  </div>
+
+  <h2>4. Dados que o desenvolvedor pode guardar</h2>
+  <p>Quando existirem conta e licença do ProntoPDV, poderão ser guardados dados como nome, e-mail, telefone, CPF/CNPJ e nome
+  do estabelecimento, plano e situação da assinatura, número de caixas e versão do programa instalado, usados só para prestar o
+  serviço, cobrar, dar suporte, cumprir obrigações legais e avisar a loja sobre o ProntoPDV.</p>
+
+  <h2>5. Dados dos clientes da loja</h2>
+  <p>Quando a loja cadastra dados de pessoas (por exemplo, CPF na nota, nome e telefone no fiado ou no WhatsApp), a loja é a
+  responsável por esses dados ("controladora", nos termos da LGPD) e deve tratá-los de acordo com a lei. Esses dados ficam nos
+  computadores da loja e, se ela ligar o backup no Google Drive, também no Drive dela.</p>
+
+  <h2>6. Compartilhamento</h2>
+  <p>O ProntoPDV não vende dados. Dados só são compartilhados com empresas que ajudam a prestar o serviço (por exemplo, emissão
+  de notas fiscais contratada pela loja), quando a lei exigir ou com autorização da loja.</p>
+
+  <h2>7. Segurança</h2>
+  <p>O ProntoPDV adota medidas para proteger os dados: o token do serviço de notas fiscais e a autorização do Google ficam só no
+  computador da loja, as senhas do sistema não são guardadas em texto aberto e os backups na nuvem podem ser trancados com senha.
+  Nenhum sistema é 100% seguro; se houver um incidente que afete os dados, a loja será avisada como manda a lei.</p>
+
+  <h2>8. Direitos e contato</h2>
+  <p>Para pedir acesso, correção, cópia ou exclusão de dados guardados pelo desenvolvedor do ProntoPDV, ou para tirar dúvidas
+  sobre esta política: <a href="mailto:welington2929@gmail.com">welington2929@gmail.com</a>.</p>
+
+  <h2>9. Mudanças nesta política</h2>
+  <p>Esta política pode ser atualizada. A versão e a data ficam no alto desta página.</p>
+</main>
+<footer><div class="cx">ProntoPDV · <a href="./">Início</a></div></footer>
+</body>
+</html>
